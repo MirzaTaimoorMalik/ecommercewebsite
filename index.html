@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenify – Premium Online Store | Quality Lifestyle &amp; Eco-Modern Goods</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <!-- Top Announcement Strip -->
+  <div class="announcement-bar">
+    Complimentary express shipping on orders over $75 · Enjoy <strong>20% OFF</strong> your first order with code <strong>GREEN20</strong>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Greenify Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </span>
+        <span>Greenify</span>
+        <span class="brand-tag">Store</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#cart" class="nav-cart-link" aria-label="View Shopping Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-count">2</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-pill">New Season Collection 2026</span>
+          <h1 class="hero-title">Discover Quality Products, <span>Shop Smarter!</span></h1>
+          <p class="hero-description">
+            Elevate your everyday living with thoughtfully crafted essentials—from botanical skincare and acoustic audio to minimalist home accents, designed for lasting performance and timeless style.
+          </p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-soft">
+              Shop Now
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#categories" class="btn btn-outline-light">Explore Collection</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>50K+</strong>
+              <span>Verified Shoppers</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.9 / 5</strong>
+              <span>Average Rating</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Curated Craftsmanship</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-spotlight" aria-label="Featured Hero Product">
+          <div class="spotlight-media">
+            <img src="https://images.unsplash.com/photo-1661596659937-14461048c037?auto=format&fit=crop&w=900&q=80" alt="Botanical Hydration Skincare Duo Set">
+            <span class="spotlight-badge">Editor's Pick · -25%</span>
+          </div>
+          <div class="spotlight-info">
+            <h3>Verde Botanical Skincare Duo</h3>
+            <p>Cold-pressed botanical extracts for deep daily radiance.</p>
+            <div class="spotlight-bottom">
+              <div class="spotlight-price">$54 <del>$72</del></div>
+              <a href="shop.html" class="btn-add-cart">View Item</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Departments</span>
+            <h2 class="section-title">Featured Categories</h2>
+            <p class="section-subtitle">Explore timeless pieces across our signature collections, crafted to blend seamlessly into modern spaces.</p>
+          </div>
+          <a href="shop.html" class="section-link">
+            Browse All Categories
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="categories-grid">
+          <a href="shop.html#catalog" class="category-card">
+            <img src="https://images.unsplash.com/photo-1737241774648-4bb74a75f470?auto=format&fit=crop&w=900&q=80" alt="Botanical Skincare Collection">
+            <div class="category-overlay">
+              <span class="category-count">18 Products</span>
+              <h3>Botanical Skincare</h3>
+              <span class="category-cta">Shop Skincare →</span>
+            </div>
+          </a>
+
+          <a href="shop.html#catalog" class="category-card">
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=80" alt="Smart Audio &amp; Tech Essentials">
+            <div class="category-overlay">
+              <span class="category-count">14 Products</span>
+              <h3>Audio &amp; Tech</h3>
+              <span class="category-cta">Shop Tech →</span>
+            </div>
+          </a>
+
+          <a href="shop.html#catalog" class="category-card">
+            <img src="https://images.unsplash.com/photo-1612031736210-59407821d078?auto=format&fit=crop&w=900&q=80" alt="Minimalist Home Decor &amp; Ceramics">
+            <div class="category-overlay">
+              <span class="category-count">22 Products</span>
+              <h3>Home &amp; Living</h3>
+              <span class="category-cta">Shop Home →</span>
+            </div>
+          </a>
+
+          <a href="shop.html#catalog" class="category-card">
+            <img src="https://images.unsplash.com/photo-1548033622-a09c95115c52?auto=format&fit=crop&w=900&q=80" alt="Everyday Bags &amp; Carry Accessories">
+            <div class="category-overlay">
+              <span class="category-count">16 Products</span>
+              <h3>Carry &amp; Fashion</h3>
+              <span class="category-cta">Shop Carry →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">This Week's Favorites</span>
+            <h2 class="section-title">Trending Products</h2>
+            <p class="section-subtitle">Most-viewed designs loved by our global community for quality, elegance, and value.</p>
+          </div>
+          <a href="shop.html" class="section-link">View Full Catalog →</a>
+        </div>
+
+        <div class="products-grid-4">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80" alt="Aura Studio Wireless Headphones">
+              <div class="badge-group">
+                <span class="discount-badge">-25%</span>
+                <span class="tag-badge">Trending</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category">Audio &amp; Tech</span>
+                <span class="product-rating"><span class="stars">★★★★★</span> 4.9</span>
+              </div>
+              <h3 class="product-title">Aura Studio Headphones</h3>
+              <p class="product-desc">Active noise cancellation with 40-hour battery life and plush acoustic cushions.</p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="price-current">$149</span>
+                  <span class="price-original">$199</span>
+                </div>
+                <a href="#cart" class="btn-add-cart">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1661630984481-e29093921ff7?auto=format&fit=crop&w=900&q=80" alt="Botanical Radiance Serum">
+              <div class="badge-group">
+                <span class="discount-badge">-20%</span>
+                <span class="tag-badge">Organic</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category">Skincare</span>
+                <span class="product-rating"><span class="stars">★★★★★</span> 4.8</span>
+              </div>
+              <h3 class="product-title">Botanical Radiance Serum</h3>
+              <p class="product-desc">Vitamin-rich green tea &amp; hyaluronic formula for calm, luminous skin.</p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="price-current">$44</span>
+                  <span class="price-original">$55</span>
+                </div>
+                <a href="#cart" class="btn-add-cart">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1613737693063-a3c03b374aaf?auto=format&fit=crop&w=900&q=80" alt="Nordic Matte Ceramic Planter">
+              <div class="badge-group">
+                <span class="discount-badge">-30%</span>
+                <span class="tag-badge">Handcrafted</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category">Home &amp; Living</span>
+                <span class="product-rating"><span class="stars">★★★★★</span> 4.9</span>
+              </div>
+              <h3 class="product-title">Nordic Ceramic Planter</h3>
+              <p class="product-desc">Minimalist stoneware pot with built-in drainage tray for indoor greenery.</p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="price-current">$38</span>
+                  <span class="price-original">$54</span>
+                </div>
+                <a href="#cart" class="btn-add-cart">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80" alt="Evergreen Heritage Daypack">
+              <div class="badge-group">
+                <span class="discount-badge">-18%</span>
+                <span class="tag-badge">New</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category">Carry &amp; Fashion</span>
+                <span class="product-rating"><span class="stars">★★★★☆</span> 4.7</span>
+              </div>
+              <h3 class="product-title">Heritage Commuter Pack</h3>
+              <p class="product-desc">Weather-resistant vegan leather daypack with padded 16-inch laptop sleeve.</p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="price-current">$115</span>
+                  <span class="price-original">$140</span>
+                </div>
+                <a href="#cart" class="btn-add-cart">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Selling Products -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Customer Favorites</span>
+            <h2 class="section-title">Best Selling Products</h2>
+            <p class="section-subtitle">Proven icons with thousands of five-star reviews across the globe.</p>
+          </div>
+          <a href="shop.html" class="section-link">Shop All Bestsellers →</a>
+        </div>
+
+        <div class="products-grid-4">
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" alt="Chrono Minimalist Smartwatch">
+              <div class="badge-group">
+                <span class="discount-badge">-22%</span>
+                <span class="tag-badge">Bestseller</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category">Audio &amp; Tech</span>
+                <span class="product-rating"><span class="stars">★★★★★</span> 5.0</span>
+              </div>
+              <h3 class="product-title">Chrono Minimalist Watch</h3>
+              <p class="product-desc">Sapphire crystal display, wellness tracking, and 10-day battery endurance.</p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="price-current">$179</span>
+                  <span class="price-original">$229</span>
+                </div>
+                <a href="#cart" class="btn-add-cart">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1651944818385-6fff2d529516?auto=format&fit=crop&w=900&q=80" alt="Cedar &amp; Sage Soy Candle Set">
+              <div class="badge-group">
+                <span class="discount-badge">-25%</span>
+                <span class="tag-badge">Bestseller</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category">Home &amp; Living</span>
+                <span class="product-rating"><span class="stars">★★★★★</span> 4.9</span>
+              </div>
+              <h3 class="product-title">Cedar &amp; Sage Candle Duo</h3>
+              <p class="product-desc">Hand-poured 100% soy wax candle paired with a glazed stoneware espresso mug.</p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="price-current">$36</span>
+                  <span class="price-original">$48</span>
+                </div>
+                <a href="#cart" class="btn-add-cart">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80" alt="Atelier Structured Tote Bag">
+              <div class="badge-group">
+                <span class="discount-badge">-20%</span>
+                <span class="tag-badge">Bestseller</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category">Carry &amp; Fashion</span>
+                <span class="product-rating"><span class="stars">★★★★★</span> 4.8</span>
+              </div>
+              <h3 class="product-title">Atelier Structured Tote</h3>
+              <p class="product-desc">Supple full-grain finish with spacious interior pockets for work and travel.</p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="price-current">$128</span>
+                  <span class="price-original">$160</span>
+                </div>
+                <a href="#cart" class="btn-add-cart">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1618994492420-b4f4d6b4890c?auto=format&fit=crop&w=900&q=80" alt="Sylvan Mist Eau de Parfum">
+              <div class="badge-group">
+                <span class="discount-badge">-15%</span>
+                <span class="tag-badge">Top Rated</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category">Botanical Care</span>
+                <span class="product-rating"><span class="stars">★★★★★</span> 4.9</span>
+              </div>
+              <h3 class="product-title">Sylvan Mist Parfum</h3>
+              <p class="product-desc">Crisp bergamot, crushed fig leaf, and warm vetiver in recyclable glass.</p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="price-current">$85</span>
+                  <span class="price-original">$100</span>
+                </div>
+                <a href="#cart" class="btn-add-cart">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Discount Promotional Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-content">
+            <span class="promo-tag">Limited-Time Seasonal Event</span>
+            <h2>Save Up to 35% on Curated Greenify Bundles</h2>
+            <p>
+              Refresh your home, skincare ritual, and daily carry in one seamless order. Unlock extra bundle savings and free priority shipping all week long.
+            </p>
+            <div class="promo-actions">
+              <a href="shop.html#offers" class="btn btn-soft">Claim Special Offers</a>
+              <span class="promo-code-box">Use Code: <strong>GREEN35</strong></span>
+            </div>
+          </div>
+          <div class="promo-visual">
+            <img src="https://images.unsplash.com/photo-1579564911342-9fc442f2384a?auto=format&fit=crop&w=1200&q=85" alt="Modern green-inspired interior living collection">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us (About Section) -->
+    <section id="about" class="section section-tint">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">The Greenify Promise</span>
+          <h2 class="section-title">Why Choose Us</h2>
+          <p class="section-subtitle">
+            We partner directly with ethical workshops and precision makers to deliver remarkable goods with effortless service.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+            </div>
+            <h3>Premium Quality</h3>
+            <p>Every item passes a 12-point craftsmanship inspection using durable, responsibly sourced materials.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" rx="2"/>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>Same-day dispatch from regional fulfillment hubs with real-time tracking straight to your door.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </div>
+            <h3>Secure Payment</h3>
+            <p>256-bit SSL encrypted checkout supporting global cards, digital wallets, and flexible installments.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1 4 1 10 7 10"/>
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+              </svg>
+            </div>
+            <h3>Easy Returns</h3>
+            <p>Shop with total peace of mind thanks to our hassle-free 30-day return and exchange guarantee.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Real Stories</span>
+          <h2 class="section-title">What Our Customers Say</h2>
+          <p class="section-subtitle">Trusted by design-minded shoppers across 40+ countries for thoughtful quality and reliable care.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">
+                "The Aura Studio Headphones and ceramic planter arrived in plastic-free packaging within two days. Everything feels genuinely elevated and built to last."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">EL</div>
+              <div class="author-meta">
+                <h4>Elena Lindqvist</h4>
+                <span>Verified Buyer · Stockholm</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">
+                "Greenify is my go-to store for thoughtful gifts. The botanical skincare serum completely transformed my morning routine, and support was wonderfully attentive."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">MR</div>
+              <div class="author-meta">
+                <h4>Marcus Reynolds</h4>
+                <span>Verified Buyer · Toronto</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">
+                "Clean aesthetic, honest pricing, and zero compromises on quality. My Atelier Tote looks brand new after six months of daily commuting."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">SK</div>
+              <div class="author-meta">
+                <h4>Sophia Kim</h4>
+                <span>Verified Buyer · Singapore</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="newsletter-copy">
+            <span class="eyebrow">Join the Inner Circle</span>
+            <h2>Subscribe for Early Drops &amp; Exclusive Offers</h2>
+            <p>Receive weekly curated edits, subscriber-only discounts, and first access to limited-edition Greenify releases.</p>
+          </div>
+          <div>
+            <form class="newsletter-form" action="#top" method="get">
+              <label for="newsletter-email" class="sr-only">Email Address</label>
+              <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address..." required>
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+            <p class="newsletter-note">No spam ever. Unsubscribe anytime with a single click.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pure-CSS Cart Drawer Modal -->
+  <aside id="cart" class="cart-modal" aria-label="Shopping Cart Drawer">
+    <a href="#top" class="cart-backdrop" aria-label="Close Cart"></a>
+    <div class="cart-drawer">
+      <div class="cart-drawer-header">
+        <h2>Your Cart (2)</h2>
+        <a href="#top" class="cart-close" aria-label="Close Cart Drawer">&times;</a>
+      </div>
+      <div class="cart-items">
+        <div class="cart-item">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=300&q=80" alt="Aura Studio Headphones">
+          <div class="cart-item-info">
+            <h4>Aura Studio Headphones</h4>
+            <p>Qty: 1 · Forest Matte</p>
+          </div>
+          <span class="cart-item-price">$149</span>
+        </div>
+        <div class="cart-item">
+          <img src="https://images.unsplash.com/photo-1661630984481-e29093921ff7?auto=format&fit=crop&w=300&q=80" alt="Botanical Radiance Serum">
+          <div class="cart-item-info">
+            <h4>Botanical Radiance Serum</h4>
+            <p>Qty: 1 · 50ml Glass</p>
+          </div>
+          <span class="cart-item-price">$44</span>
+        </div>
+      </div>
+      <div class="cart-drawer-footer">
+        <div class="cart-subtotal">
+          <span>Subtotal</span>
+          <span>$193.00</span>
+        </div>
+        <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
+        <a href="#top" class="btn btn-soft">Close Drawer</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Professional Footer (Contact Anchor) -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </span>
+            <span>Greenify</span>
+          </a>
+          <p>
+            A modern international e-commerce destination dedicated to refined design, conscious materials, and smarter everyday shopping.
+          </p>
+          <div class="social-links">
+            <a href="#contact" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="X / Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All Products</a></li>
+            <li><a href="shop.html#offers">Special Offers</a></li>
+            <li><a href="index.html#about">Why Choose Us</a></li>
+            <li><a href="#cart">Shopping Cart</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Customer Care</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#about">Shipping &amp; Delivery</a></li>
+            <li><a href="index.html#about">30-Day Returns</a></li>
+            <li><a href="shop.html">Track Your Order</a></li>
+            <li><a href="index.html#about">Sustainability Charter</a></li>
+            <li><a href="index.html#contact">Help Center</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="contact-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>742 Evergreen Boulevard, Suite 400, Portland, OR 97205</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>+1 (800) 555-0194</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>concierge@greenifystore.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Greenify – Premium Online Store. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#top">Privacy Policy</a>
+          <a href="#top">Terms of Service</a>
+          <a href="#top">Cookie Preferences</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
